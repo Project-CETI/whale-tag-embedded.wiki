@@ -19,4 +19,4 @@ If an error occurs at boot the 3 LEDs on the board display the following behavio
         15. EGC Logging Error
     - Red LED flashes on critical errors
 
-After the error read out the either the yellow or red LED will stay on for 10 seconds to indicate if the error is noncritical or critical respectively
+After the error read out either the yellow or red LED will stay on for 10 seconds to indicate if the error is noncritical or critical respectively
