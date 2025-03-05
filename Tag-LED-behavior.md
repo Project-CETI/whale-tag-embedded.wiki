@@ -1,3 +1,4 @@
+# Descirption
 If an error occurs at boot the 3 LEDs on the board display the following behavior:
 
     - Yellow LED flashes as "clock" signal
